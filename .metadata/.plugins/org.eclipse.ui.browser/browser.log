@@ -1,0 +1,17 @@
+
+Sep 19, 2024 24:33:22.29 NEW SESSION
+Sep 19, 2024 24:33:22.31 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 24:34:12.65 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 24:34:44.94 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 01:07:13.28 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 01:07:46.53 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 01:10:22.19 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 01:10:55.56 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 02:16:01.78 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 02:16:35.04 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 02:22:17.14 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 02:22:46.93 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 02:23:58.04 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 02:24:31.30 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+Sep 19, 2024 02:28:00.68 Created TensorFlow Lite XNNPACK delegate for CPU.
+Sep 19, 2024 02:33:54.61 Created TensorFlow Lite XNNPACK delegate for CPU.

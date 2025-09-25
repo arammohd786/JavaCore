@@ -1,0 +1,28 @@
+package array;
+class A{
+   public static int a = 40;
+}
+class B extends A{
+	int a =  20 ;
+	void m() {
+		System.out.println(a);
+		System.out.println(super.a);
+	}
+	
+	
+	
+}
+
+public class This
+{
+	int a = 10;
+
+	public static void main(String[] args) {
+		int a = 20;
+		B b = new B();
+		b.m();
+		
+
+	}
+
+}

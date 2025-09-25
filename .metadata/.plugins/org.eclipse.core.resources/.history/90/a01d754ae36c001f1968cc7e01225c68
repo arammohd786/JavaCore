@@ -1,0 +1,17 @@
+package array;
+class A{
+    public static int a = 40;
+}
+
+public class This {
+	int a = 10;
+
+	public static void main(String[] args) {
+		int a = 20;
+		A b = new A();
+		System.out.println(b.a);
+		
+
+	}
+
+}

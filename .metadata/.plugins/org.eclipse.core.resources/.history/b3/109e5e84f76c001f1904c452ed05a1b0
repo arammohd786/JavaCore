@@ -1,0 +1,27 @@
+package array;
+
+import java.util.Iterator;
+
+public class TrappedWater{
+	public static int tp(int a[]) {
+		int n = a.length;
+		int leftmax = new int[n];
+		leftmax[0] = a[0];
+		for(int i = 0 ; i < a.length ; i++) {
+			leftmax = Math.max(a[n],a[n-1]);
+		}
+		
+	}
+	public static void main(String[] args) {
+		
+		
+		
+	
+		
+		
+		
+
+	}
+
+	
+}

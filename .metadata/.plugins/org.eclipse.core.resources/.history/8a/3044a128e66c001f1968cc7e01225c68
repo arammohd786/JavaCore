@@ -1,0 +1,31 @@
+package array;
+class A{
+    private int a;
+    void m(int b) {
+    	int a = 20;
+    	this.a = b;
+    	 System.out.println(a);
+}
+     void show() {
+    	
+    	 System.out.println(this.a);
+     }
+
+}
+
+public class This
+{
+
+	public static void main(String[] args) {
+		A b = new A();
+		b.m(10);
+		b.show();
+	
+		
+		
+		
+
+	}
+
+	
+}

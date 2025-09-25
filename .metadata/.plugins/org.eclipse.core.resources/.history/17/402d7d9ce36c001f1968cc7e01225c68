@@ -1,0 +1,18 @@
+package array;
+class A{
+    int a = 40;
+}
+
+public class This extends A{
+	int a = 10;
+
+	public static void main(String[] args) {
+		int a = 20;
+		A b = new A();
+		System.out.println(a);
+		
+		
+
+	}
+
+}
